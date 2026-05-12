@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Queries\\CQRSAndMediatRDemo.Queries.csproj": {}
+  },
+  "projects": {
+    "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Model\\CQRSAndMediatRDemo.Model.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Model\\CQRSAndMediatRDemo.Model.csproj",
+        "projectName": "CQRSAndMediatRDemo.Model",
+        "projectPath": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Model\\CQRSAndMediatRDemo.Model.csproj",
+        "packagesPath": "C:\\Users\\rsingh585\\.nuget\\packages\\",
+        "outputPath": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Model\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\rsingh585\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[14.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.200\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Queries\\CQRSAndMediatRDemo.Queries.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Queries\\CQRSAndMediatRDemo.Queries.csproj",
+        "projectName": "CQRSAndMediatRDemo.Queries",
+        "projectPath": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Queries\\CQRSAndMediatRDemo.Queries.csproj",
+        "packagesPath": "C:\\Users\\rsingh585\\.nuget\\packages\\",
+        "outputPath": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Queries\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\rsingh585\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Model\\CQRSAndMediatRDemo.Model.csproj": {
+                "projectPath": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Model\\CQRSAndMediatRDemo.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[14.1.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[11.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.200\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

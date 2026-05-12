@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7526707-4302-4D49-A262-2B40106F1108}|CQRSAndMediatRDemo\\CQRSAndMediatRDemo.csproj|c:\\d-drive\\project\\cqrsandmediatrdemo\\cqrsandmediatrdemo\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7526707-4302-4D49-A262-2B40106F1108}|CQRSAndMediatRDemo\\CQRSAndMediatRDemo.csproj|solutionrelative:cqrsandmediatrdemo\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}|CQRSAndMediatRDemo.Handlers\\CQRSAndMediatRDemo.Handlers.csproj|c:\\d-drive\\project\\cqrsandmediatrdemo\\cqrsandmediatrdemo.handlers\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}|CQRSAndMediatRDemo.Handlers\\CQRSAndMediatRDemo.Handlers.csproj|solutionrelative:cqrsandmediatrdemo.handlers\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}|CQRSAndMediatRDemo.Data\\CQRSAndMediatRDemo.Data.csproj|c:\\d-drive\\project\\cqrsandmediatrdemo\\cqrsandmediatrdemo.data\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}|CQRSAndMediatRDemo.Data\\CQRSAndMediatRDemo.Data.csproj|solutionrelative:cqrsandmediatrdemo.data\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF32F1E-B869-435E-A04A-7FD5E533735F}|CQRSAndMediatRDemo.Commands\\CQRSAndMediatRDemo.Commands.csproj|c:\\d-drive\\project\\cqrsandmediatrdemo\\cqrsandmediatrdemo.commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF32F1E-B869-435E-A04A-7FD5E533735F}|CQRSAndMediatRDemo.Commands\\CQRSAndMediatRDemo.Commands.csproj|solutionrelative:cqrsandmediatrdemo.commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Data\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "CQRSAndMediatRDemo.Data\\StudentRepository.cs",
+              "ToolTip": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Data\\StudentRepository.cs",
+              "RelativeToolTip": "CQRSAndMediatRDemo.Data\\StudentRepository.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:38:16.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Commands\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "CQRSAndMediatRDemo.Commands\\CreateStudentCommand.cs",
+              "ToolTip": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Commands\\CreateStudentCommand.cs",
+              "RelativeToolTip": "CQRSAndMediatRDemo.Commands\\CreateStudentCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:37:08.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateStudentHandler.cs",
+              "DocumentMoniker": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Handlers\\CreateStudentHandler.cs",
+              "RelativeDocumentMoniker": "CQRSAndMediatRDemo.Handlers\\CreateStudentHandler.cs",
+              "ToolTip": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo.Handlers\\CreateStudentHandler.cs",
+              "RelativeToolTip": "CQRSAndMediatRDemo.Handlers\\CreateStudentHandler.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwB8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:37:23.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "CQRSAndMediatRDemo\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\D-drive\\Project\\CQRSAndMediatRDemo\\CQRSAndMediatRDemo\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "CQRSAndMediatRDemo\\Controllers\\StudentsController.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAgwCwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:36:38.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

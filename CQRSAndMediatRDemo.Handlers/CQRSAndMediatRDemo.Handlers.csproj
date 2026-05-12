@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CQRSAndMediatRDemo.Commands\CQRSAndMediatRDemo.Commands.csproj" />
+    <ProjectReference Include="..\CQRSAndMediatRDemo.Data\CQRSAndMediatRDemo.Data.csproj" />
+    <ProjectReference Include="..\CQRSAndMediatRDemo.Model\CQRSAndMediatRDemo.Model.csproj" />
+    <ProjectReference Include="..\CQRSAndMediatRDemo.Queries\CQRSAndMediatRDemo.Queries.csproj" />
+  </ItemGroup>
+
+</Project>

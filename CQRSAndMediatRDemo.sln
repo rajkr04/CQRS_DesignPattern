@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CQRSAndMediatRDemo", "CQRSAndMediatRDemo\CQRSAndMediatRDemo.csproj", "{E7526707-4302-4D49-A262-2B40106F1108}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CQRSAndMediatRDemo.Model", "CQRSAndMediatRDemo.Model\CQRSAndMediatRDemo.Model.csproj", "{D6098393-A4B3-47D3-AA49-8C16063CECDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CQRSAndMediatRDemo.Data", "CQRSAndMediatRDemo.Data\CQRSAndMediatRDemo.Data.csproj", "{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CQRSAndMediatRDemo.Queries", "CQRSAndMediatRDemo.Queries\CQRSAndMediatRDemo.Queries.csproj", "{4DE296C9-1668-4B7F-99D7-5CA8561E5789}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CQRSAndMediatRDemo.Commands", "CQRSAndMediatRDemo.Commands\CQRSAndMediatRDemo.Commands.csproj", "{0EF32F1E-B869-435E-A04A-7FD5E533735F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CQRSAndMediatRDemo.Handlers", "CQRSAndMediatRDemo.Handlers\CQRSAndMediatRDemo.Handlers.csproj", "{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7526707-4302-4D49-A262-2B40106F1108}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7526707-4302-4D49-A262-2B40106F1108}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7526707-4302-4D49-A262-2B40106F1108}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7526707-4302-4D49-A262-2B40106F1108}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6098393-A4B3-47D3-AA49-8C16063CECDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6098393-A4B3-47D3-AA49-8C16063CECDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6098393-A4B3-47D3-AA49-8C16063CECDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6098393-A4B3-47D3-AA49-8C16063CECDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56EF23D0-0A36-418F-BB62-CF5EB40A0EF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DE296C9-1668-4B7F-99D7-5CA8561E5789}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DE296C9-1668-4B7F-99D7-5CA8561E5789}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DE296C9-1668-4B7F-99D7-5CA8561E5789}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DE296C9-1668-4B7F-99D7-5CA8561E5789}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EF32F1E-B869-435E-A04A-7FD5E533735F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EF32F1E-B869-435E-A04A-7FD5E533735F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EF32F1E-B869-435E-A04A-7FD5E533735F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EF32F1E-B869-435E-A04A-7FD5E533735F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D863B5E-02D1-4E15-A2D0-AC5B3654C75F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8721B32A-5801-4F92-8703-DD6BB831C881}
+	EndGlobalSection
+EndGlobal

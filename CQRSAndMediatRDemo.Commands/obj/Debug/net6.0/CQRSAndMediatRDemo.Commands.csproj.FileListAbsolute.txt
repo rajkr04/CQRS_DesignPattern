@@ -1,0 +1,15 @@
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\bin\Debug\net6.0\CQRSAndMediatRDemo.Commands.deps.json
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\bin\Debug\net6.0\CQRSAndMediatRDemo.Commands.dll
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\bin\Debug\net6.0\CQRSAndMediatRDemo.Commands.pdb
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\bin\Debug\net6.0\CQRSAndMediatRDemo.Model.dll
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\bin\Debug\net6.0\CQRSAndMediatRDemo.Model.pdb
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.csproj.AssemblyReference.cache
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.GeneratedMSBuildEditorConfig.editorconfig
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.AssemblyInfoInputs.cache
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.AssemblyInfo.cs
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.csproj.CoreCompileInputs.cache
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndM.2E874549.Up2Date
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.dll
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\refint\CQRSAndMediatRDemo.Commands.dll
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\CQRSAndMediatRDemo.Commands.pdb
+C:\D-drive\Project\CQRSAndMediatRDemo\CQRSAndMediatRDemo.Commands\obj\Debug\net6.0\ref\CQRSAndMediatRDemo.Commands.dll
